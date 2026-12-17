@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "edgeorigin": {
+      "url": "https://edgeorigin.app/mcp/agents"
+    }
+  }
+}
