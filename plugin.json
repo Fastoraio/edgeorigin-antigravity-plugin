@@ -1,7 +1,7 @@
 {
   "name": "edgeorigin",
   "displayName": "EdgeOrigin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Manage an authorized EdgeOrigin website with OAuth-scoped access to site context, posts, pages, drafts, publishing, media, themes, and plugins.",
   "logo": "assets/logo.svg",
   "author": {
